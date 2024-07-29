@@ -1,49 +1,93 @@
+## FrontEnd Design Overview
 
-### FrontEnd Design Overview
-
-**Frontend Components:**
-- **Navbar**: Contains navigation links and action buttons.
+### Components
+- **Navigation bar**: Contains navigation links and action buttons.
 - **Main Content Area**: Displays media based on selected section.
-- **Selection Mode**: Allows users to select multiple items for bulk actions.
 
----
+## Detailed Navigation Flow
 
-### Navbar
+### AI Tag Toggle
 
-1. **AI Tag Toggle**:
-  - **Default**: Disabled
-  - **Enabled**: Classify media by category. (will take long time in initial run)
-  - **Disabled**: Groups by directory.
+  - **Enabled**: Classify media by category. (will take long for the first time)
+  - **Disabled**: Groups by directory. (Default)
   - **Toggles routes**: between `/class` and `/directory`
 
-2. **Images**
-   - View images.
-   - **Routes**: `/img/class`, `/img/directory`
+### Images
 
-3. **Videos**
-   - View videos.
-   - **Routes**: `/vid/class`, `/vid/directory`
+1. **Viewing Images:**
+   - By default, the application shows recent images or images grouped by directory.
+   - Use the navbar to switch between directory and class-based views.
 
-4. **Hidden Files**
-   - View all hidden files, including images and videos.
-   - **Routes**: `/hidden/class`, `/hidden/directory`
+2. **Selecting Images:**
+   - Click on the “Select” button in the navbar to enable selection mode.
+   - Click on individual images to select them.
 
-5. **Trash**
-   - View all trashed files and manage them.
-   - **Routes**: `/trash/class`, `/trash/directory`
+3. **Performing Actions:**
+   - After selecting images, choose the desired action (e.g., hide, delete) from the navbar.
 
-6. **Selection Mode Toggle**
-  -  Switches to selection mode.
-  - Once Selection mode is enabled,
-    - Click to select Media or Group
-    - Click again to deselect
-  - **Actions**:
-    - **Hide**: Moves selected items to hidden state.
-    - **Delete**: Permanently removes selected items.
-    - **To Trash**: Moves selected items to Trash.
-    - **Restore**: Restores selected items from Trash.
-    - **Unhide**: Restores visibility of hidden items.
+### Videos
+
+1. **Viewing Videos:**
+   - Similar to images, but with video files. Toggle between class and directory views as needed.
+
+2. **Selecting Videos:**
+   - Enable selection mode and select videos as required.
+
+3. **Performing Actions:**
+   - Use the navbar options to apply actions to selected videos.
+
+### Hidden Files
+
+1. **Viewing Hidden Files:**
+   - Access hidden files via the navbar and choose to view by class or directory.
+
+2. **Selecting Hidden Files:**
+   - Enable selection mode and select files for management.
+
+3. **Performing Actions:**
+   - Options include unhide, delete, or move to trash.
+
+### Trash
+
+1. **Viewing Trash:**
+   - Shows all files moved to Trash. You can view them grouped by class or directory.
+
+2. **Selecting Trash Files:**
+   - Select files to restore or permanently delete.
+
+3. **Performing Actions:**
+   - Choose restore to return files to their original location or delete for permanent removal.
+
+### Selection Mode
+
+- **Enable/Disable Select Mode:** Toggles the ability to select multiple media items for bulk actions.
+- **Select:** Click the card.
+- **Deselect:** Click again.
+
+**Actions After Selecting Media:**
+
+1. **Hide:**
+   - Route: `/hide`
+   - Description: Hides the selected media files, making them invisible in the default views.
+   
+2. **Delete:**
+   - Route: `/delete`
+   - Description: Permanently removes the selected media files from the database and storage.
+
+3. **To Trash:**
+   - Route: `/toTrash`
+   - Description: Moves the selected media files to the Trash section for potential restoration or permanent deletion later.
+
+4. **Restore:**
+   - Route: `/restore`
+   - Description: Restores selected files from Trash back to their original location.
+
+1. **Unhide:**
+   - Route: `/unhide`
+   - Description: Hides the selected media files, making them invisible in the default views
+
 ---
+
 
 ### Visual Overview
 
