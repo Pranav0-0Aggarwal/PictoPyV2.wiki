@@ -116,5 +116,3 @@ erDiagram
 - **Selection:** The frontend sends the selected media paths to the backend.
 - **Bulk Action Request:** The backend processes actions like hide or delete on selected media.
 - **Update Records:** The database is updated with new states for the selected media.
-
-This design ensures that the backend handles all data operations efficiently, processes user requests accurately, and provides a seamless interaction between the frontend and the database.
