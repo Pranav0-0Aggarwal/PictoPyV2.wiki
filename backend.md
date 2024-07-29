@@ -47,24 +47,29 @@ graph TD
 ```mermaid
 erDiagram
     MEDIA {
-        INTEGER mediaID PK
-        TEXT hash UNIQUE
-        TEXT path UNIQUE
-        TEXT directory
-        TEXT fileType 
-        TIMESTAMP
-    }
-    CLASS {
-        INTEGER classID PK
-        TEXT class UNIQUE
-    }
-    JUNCTION {
-        INTEGER mediaID FK
-        INTEGER classID FK
+        INTEGER mediaID PK "Primary Key"
+        TEXT hash "Unique Hash"
+        TEXT path "File Path"
+        TEXT directory "Directory"
+        TEXT fileType "File Type"
+        TIMESTAMP modifiedTime "Modification Timestamp"
+        INTEGER hidden "Hidden Flag"
     }
 
-    MEDIA ||--o{ JUNCTION : contains
-    CLASS ||--o{ JUNCTION : contains
+    CLASS {
+        INTEGER classID PK "Primary Key"
+        TEXT class "Class Name"
+    }
+
+    JUNCTION {
+        INTEGER mediaID FK "Foreign Key to MEDIA"
+        INTEGER classID FK "Foreign Key to CLASS"
+    }
+
+    %% Define relationships
+    JUNCTION ||--o| MEDIA : contains
+    JUNCTION ||--o| CLASS : belongsTo
+
 ```
 
 **3. Media Processing:**
