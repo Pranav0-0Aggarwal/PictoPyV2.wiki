@@ -23,7 +23,6 @@ graph TD
     Database -->|Fetch Media| MediaData[Media Data]
     Database -->|Update State| StateUpdate[State Update]
 
-    MediaProcessing -->|Classify| Classification
     Classification -->|Store Classification| Database
 
     ErrorLogging -->|Log Errors| LogFile[Log File]
