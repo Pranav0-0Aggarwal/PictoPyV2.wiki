@@ -53,7 +53,6 @@ erDiagram
         TEXT directory
         TEXT fileType 
         TIMESTAMP
-        INTEGER hidden
     }
     CLASS {
         INTEGER classID PK
