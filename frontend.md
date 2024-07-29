@@ -1,10 +1,10 @@
 ## FrontEnd Design Overview
 
 ### Components
-- **Main Content Area**: Displays media based on clicked section.
-- **Navigation bar**: Contains navigation links and action buttons.
+- **[Main Content Area](### Media Content Area)**: Displays media based on clicked section.
+- **[Navigation](## Navigation Flow)**: Contains navigation links and action buttons.
 
-### Main Media Component Overview
+### Media Content Area
 > The Main Media Component is crucial for displaying media content such as images and videos. The design should handle various user interactions including opening/playing media, navigating between media, and closing the media view.
 
 **Components:**
@@ -32,7 +32,7 @@ graph TD
     MediaCards -->|Select| Selection[Select Effect]
 ```
 
-## Detailed Navigation Flow
+## Navigation Flow
 
 ### AI Tag Toggle
 
