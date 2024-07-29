@@ -2,7 +2,7 @@
 
 ### Components
 - **Navigation bar**: Contains navigation links and action buttons.
-- **Main Content Area**: Displays media based on selected section.
+- **Main Content Area**: Displays media based on clicked section.
 
 ## Detailed Navigation Flow
 
