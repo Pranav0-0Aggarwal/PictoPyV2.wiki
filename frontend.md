@@ -1,8 +1,8 @@
 ## FrontEnd Design Overview
 
 ### Components
-- **[Main Content Area](./)**: Displays media based on clicked section.
-- **[Navigation](./)**: Contains navigation links and action buttons.
+- **[Main Content Area](./frontend/#media-content-area)**: Displays media based on clicked section.
+- **[Navigation](./frontend/#navigation-flow)**: Contains navigation links and action buttons.
 
 ### Media Content Area
 > The Main Media Component is crucial for displaying media content such as images and videos. The design should handle various user interactions including opening/playing media, navigating between media, and closing the media view.
