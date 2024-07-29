@@ -10,7 +10,7 @@ The backend is responsible for handling data operations, processing requests, an
 - **Media Processing**: Handles media operations, such as fetching, classifying, and updating records.
 - **Error Logging**: Captures and logs errors for debugging and monitoring [TODO].
 
-### Mermaid.js Diagram for Backend
+### Visual Flow of BackEnd
 
 ```mermaid
 graph TD
@@ -43,6 +43,30 @@ graph TD
 - **Operations:**
   - **Fetch Media:** Retrieves media records based on filters or criteria.
   - **Update State:** Updates media records to reflect changes like hiding or deletion.
+- **Schema**
+```mermaid
+erDiagram
+    MEDIA {
+        INTEGER mediaID PK
+        TEXT hash UNIQUE
+        TEXT path UNIQUE
+        TEXT directory
+        TEXT fileType CHECK(fileType IN ('img', 'vid'))
+        TIMESTAMP modifiedTime DEFAULT CURRENT_TIMESTAMP
+        INTEGER hidden
+    }
+    CLASS {
+        INTEGER classID PK
+        TEXT class UNIQUE
+    }
+    JUNCTION {
+        INTEGER mediaID FK
+        INTEGER classID FK
+    }
+
+    MEDIA ||--o{ JUNCTION : contains
+    CLASS ||--o{ JUNCTION : contains
+```
 
 **3. Media Processing:**
 - **Classify Media:** Classifies media based on predefined criteria or user input.
