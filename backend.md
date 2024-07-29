@@ -69,7 +69,7 @@ graph TD
    - **Select Media:** Updates selection state based on user actions.
    - **Bulk Actions:** Applies actions to selected media (e.g., hide or delete).
 
-4. **Error Handling:**
+4. **Error Handling:** [TODO]
    - **Capture Errors:** Logs errors that occur during backend operations.
    - **Monitor Logs:** Reviews log files for error tracking and debugging.
 
