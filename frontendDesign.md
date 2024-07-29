@@ -1,8 +1,36 @@
 ## FrontEnd Design Overview
 
 ### Components
-- **Navigation bar**: Contains navigation links and action buttons.
 - **Main Content Area**: Displays media based on clicked section.
+- **Navigation bar**: Contains navigation links and action buttons.
+
+### Main Media Component Overview
+> The Main Media Component is crucial for displaying media content such as images and videos. The design should handle various user interactions including opening/playing media, navigating between media, and closing the media view.
+
+**Components:**
+- **Media Cards**: Display media thumbnails.
+- **Media Viewer**: Displays the selected media with controls.
+- **Navigation Controls**: Includes previous, next, and close buttons.
+- **Progress Indicator**: Shows loading status while media is being processed.
+
+### Mermaid.js Diagram for Main Media Component
+
+```mermaid
+graph TD
+    MediaCards[Media Cards] -->|Click| MediaViewer[Media Viewer]
+    MediaViewer -->|Previous| Previous[Previous Media]
+    MediaViewer -->|Next| Next[Next Media]
+    MediaViewer -->|Close| Close[Close Media Viewer]
+
+    MediaCards -->|Hover| HoverEffect[Hover Effect]
+
+    MediaViewer -->|Play/Display| MediaContent[Media Content]
+    MediaContent -->|Loading| Loading[Loading Indicator]
+    MediaContent -->|Open| Open[Open Media]
+    MediaContent -->|Play| Play[Play Media]
+
+    MediaCards -->|Select| Selection[Select Effect]
+```
 
 ## Detailed Navigation Flow
 
