@@ -51,8 +51,8 @@ erDiagram
         TEXT hash UNIQUE
         TEXT path UNIQUE
         TEXT directory
-        TEXT fileType CHECK(fileType IN ('img', 'vid'))
-        TIMESTAMP modifiedTime DEFAULT CURRENT_TIMESTAMP
+        TEXT fileType 
+        TIMESTAMP
         INTEGER hidden
     }
     CLASS {
