@@ -1,0 +1,93 @@
+### System Design for Backend
+
+The backend is responsible for handling data operations, processing requests, and interacting with the database. This includes retrieving media, managing selections, processing hide/delete operations, and serving the media content.
+
+### Backend Overview
+
+**Components:**
+- **API Endpoints**: Handles requests for media retrieval, actions (hide, delete), and navigation.
+- **Database**: Stores media metadata, file paths, and state (e.g., hidden, deleted).
+- **Media Processing**: Handles media operations, such as fetching, classifying, and updating records.
+- **Error Logging**: Captures and logs errors for debugging and monitoring [TODO].
+
+### Mermaid.js Diagram for Backend
+
+```mermaid
+graph TD
+    APIEndpoints[API Endpoints] -->|Request Media| Database[Database]
+    APIEndpoints -->|Perform Actions| MediaProcessing[Media Processing]
+    MediaProcessing -->|Update Records| Database
+    MediaProcessing -->|Classify Media| Classification[Classification]
+    APIEndpoints -->|Error Logging| ErrorLogging[Error Logging]
+
+    Database -->|Fetch Media| MediaData[Media Data]
+    Database -->|Update State| StateUpdate[State Update]
+
+    MediaProcessing -->|Classify| Classification
+    Classification -->|Store Classification| Database
+
+    ErrorLogging -->|Log Errors| LogFile[Log File]
+```
+
+### Detailed Backend Component Behavior
+
+**1. API Endpoints:**
+- **Handles Requests:**
+  - **Media Retrieval:** Provides media data based on requests (e.g., `/img/class`, `/vid/directory`).
+  - **Actions (Hide/Delete):** Processes actions requested by the frontend (e.g., `/hide`, `/delete`).
+  - **Selection Management:** Manages media selection states (e.g., `/select`).
+
+**2. Database:**
+- **Stores:**
+  - **Media Metadata:** File paths, types, and associated metadata.
+  - **State:** Hidden status, deleted status, and timestamps for actions.
+- **Operations:**
+  - **Fetch Media:** Retrieves media records based on filters or criteria.
+  - **Update State:** Updates media records to reflect changes like hiding or deletion.
+
+**3. Media Processing:**
+- **Classify Media:** Classifies media based on predefined criteria or user input.
+- **Update Records:** Updates the database with new classification information or action results.
+
+**4. Error Logging:**[TODO]
+- **Captures Errors:** Logs errors encountered during API operations or media processing.
+- **Stores Logs:** Saves error information to a log file for monitoring and debugging.
+
+### Example User Interaction Flow
+
+1. **Request Media:**
+   - **API Call:** Frontend requests media using endpoints (e.g., `/img/class`).
+   - **Database Query:** Retrieves media data from the database.
+   - **Response:** Sends media data back to the frontend.
+
+2. **Perform Actions:**
+   - **Hide/Delete Request:** Frontend requests to hide or delete selected media.
+   - **Media Processing:** Updates the state of media items in the database.
+   - **Response:** Sends confirmation or updated data back to the frontend.
+
+3. **Selection Management:**
+   - **Select Media:** Updates selection state based on user actions.
+   - **Bulk Actions:** Applies actions to selected media (e.g., hide or delete).
+
+4. **Error Handling:**
+   - **Capture Errors:** Logs errors that occur during backend operations.
+   - **Monitor Logs:** Reviews log files for error tracking and debugging.
+
+### Detailed Flow for Media Retrieval and Actions
+
+**1. Media Retrieval:**
+- **Request:** The frontend makes an API call to retrieve media (e.g., `/img/class`).
+- **Database Query:** The backend queries the database for the required media.
+- **Response:** The backend sends the media data in JSON format to the frontend.
+
+**2. Hide/Delete Actions:**
+- **Request:** The frontend sends a request to hide or delete media (e.g., `/hide` or `/delete`).
+- **Media Processing:** The backend updates the media state in the database (e.g., set `hidden` flag).
+- **Response:** The backend confirms the action and updates the frontend.
+
+**3. Selection and Bulk Actions:**
+- **Selection:** The frontend sends the selected media paths to the backend.
+- **Bulk Action Request:** The backend processes actions like hide or delete on selected media.
+- **Update Records:** The database is updated with new states for the selected media.
+
+This design ensures that the backend handles all data operations efficiently, processes user requests accurately, and provides a seamless interaction between the frontend and the database.
