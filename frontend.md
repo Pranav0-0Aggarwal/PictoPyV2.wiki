@@ -37,7 +37,9 @@ graph TD
 ### AI Tag Toggle
 
   - **Enabled**: Classify media by category. (will take long for the first time)
-  - **Disabled**: Groups by directory. (Default)
+  - **Disabled**: 
+    - Groups by directory. (Default)
+    - This should be similar to **Albums**, where creating a new album means creates new directory with desired images.
   - **Toggles routes**: between `/class` and `/directory`
 
 ### Images
