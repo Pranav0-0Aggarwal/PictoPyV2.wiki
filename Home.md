@@ -4,11 +4,10 @@
 
 ### Released Candidates:
 - **Location:**
-  - Navigate to the **Releases** section of the [repository](../releases).
+  - Navigate to the [**Releases**](../releases) section of the repository.
 - **Details:**
-  - This section contains stable versions of the application.
+  - This section will contain stable versions of the application.
   - Download the desired release by clicking on the relevant version.
-  - Extract the downloaded zip file to access the executable files.
 
 ### Bleeding Edge Candidates:
 - **Location:**
