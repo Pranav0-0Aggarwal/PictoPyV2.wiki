@@ -1,7 +1,3 @@
-# Getting Started
-
-![PictoPy Logo](static/asset/favicon.ico)
-
 ## Development Guide
 
 This guide provides detailed instructions for setting up the PictoPy development environment, running the application, and understanding its architecture. Follow these steps to contribute to the project or customize it for your needs.
