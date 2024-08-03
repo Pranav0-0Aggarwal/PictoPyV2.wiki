@@ -37,6 +37,9 @@ graph TD
   - **Selection Management:** Manages media selection states (e.g., `/select`).
 
 **2. Database:**
+- SQLite is being used for DB
+  - As the app is local-first.
+  - DB is operated in ***WAL-mode**, for independent read operations.
 - **Stores:**
   - **Media Metadata:** File paths, types, and associated metadata.
   - **State:** Hidden status, deleted status, and timestamps for actions.
