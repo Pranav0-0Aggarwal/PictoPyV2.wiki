@@ -1,4 +1,3 @@
-# Native App Packaging
 
 ## Introduction
 
