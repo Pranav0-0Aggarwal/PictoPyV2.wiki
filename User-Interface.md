@@ -1,4 +1,3 @@
-## FrontEnd Design Overview
 
 ### Components
 - **[Main Content Area](./frontend/#media-content-area)**: Displays media based on clicked section.
