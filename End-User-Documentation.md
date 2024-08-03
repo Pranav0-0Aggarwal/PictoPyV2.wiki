@@ -1,5 +1,3 @@
-# End-User Guide
-
 ## Where to Get the Executables:
 
 ### Released Candidates:
