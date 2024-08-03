@@ -65,7 +65,7 @@ PictoPy is an advanced multimedia management application designed to streamline 
   - The leftmost icon on the navigation bar is the toggle for AI tags. Hover over it to verify.
 - **First-Time Use:**
   - Clicking this icon for the first time will initiate a processing task for all media under the home directory. This can take some time.
-  - To avoid waiting, click the icon again to toggle AI tags off, and browse the gallery while the processing continues in the background.
+  - To avoid waiting, click the icon again to toggle `AI tags` off, and browse the gallery while the processing continues in the background.
 
 ## Resetting the App:
 
