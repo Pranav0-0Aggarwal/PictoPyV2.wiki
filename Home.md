@@ -1,7 +1,7 @@
 
-<p align="center">
+<div align="center">
   <img src="../raw/master/static/asset/favicon.ico" alt="PictoPy Logo" width="100px">
-</p>
+</div>
 
 ## PictoPy
 
