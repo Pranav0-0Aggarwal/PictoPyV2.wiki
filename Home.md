@@ -1,11 +1,5 @@
-<div style="
-    border: 4px solid white;
-    padding: 4px;
-    width: 200px;
-    align: center;
-    border-radius: 10px; 
-    justify-content: center;
-">
+<div style="border: 4px solid white; padding: 4px; width: 100px; text-align: center;">
+
   <img src="../raw/master/static/asset/favicon.ico" alt="PictoPy Logo">
 </div>
 
