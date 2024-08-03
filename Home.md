@@ -11,7 +11,7 @@
 
 ### Bleeding Edge Candidates:
 - **Location:**
-  - Navigate to the **Actions** section of the repository.
+  - Navigate to the [**Actions**](../actions] section of the repository.
 - **Details:**
   - This section contains the latest builds, which may include new features and bug fixes.
   - Click on the latest (topmost) action in the list.
