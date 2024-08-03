@@ -1,8 +1,19 @@
-## PictoPy
-
-<div align="center">
-  <img src="../raw/master/static/asset/favicon.ico" alt="PictoPy Logo" width="100px">
+<div style="
+    border: 4px solid white;
+    padding: 4px;
+    width: 300px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 10px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+">
+  <img src="../raw/master/static/asset/favicon.ico" alt="PictoPy Logo">
 </div>
+
+## PictoPy
 
 PictoPy is an advanced multimedia management application designed to streamline the organization, classification, and manipulation of images and videos. Built with a robust backend using Flask and a dynamic frontend leveraging modern web technologies, PictoPy provides a seamless user experience for managing media files.
 
