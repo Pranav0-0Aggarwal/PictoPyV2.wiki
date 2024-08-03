@@ -26,11 +26,11 @@
 ### General Instructions:
 - Once you have the executable files, simply run them to start the application.
 
-### Note for Windows Users:
-- **False Positive Detection:**
-  - Windows Defender may falsely detect the executable as a Trojan. This is a known issue, as detailed [here](../issues/39).
-  - To proceed, you need to allow this threat in Windows Defender.
-  - Once allowed, you can execute the application.
+> Note for Windows Users:
+>- **False Positive Detection:**
+>  - Windows Defender may falsely detect the executable as a Trojan. This is a known issue, as mentioned [here](../issues/39).
+>  - To proceed, you need to allow this threat in Windows Defender.
+>  - Once allowed, you can execute the application.
 
 ### Successful Execution:
 - Upon successful execution, you should see the gallery interface with a navigation bar.
