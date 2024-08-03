@@ -64,7 +64,8 @@ The Browser Interface allows you to run PictoPy as a web application accessible 
 
 #### Native Interface
 
-The Native Interface allows you to run PictoPy as a standalone application. However, this is not suitable for non-native environments like Replit, GitHub Codespaces, or IDx.
+The Native Interface allows you to run PictoPy as a standalone application. 
+> **Note:** this is not suitable for non-native environments like Replit, GitHub Codespaces, or IDx.
 
 **Requirements:**
 - Python 3.10 or higher
