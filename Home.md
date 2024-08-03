@@ -1,5 +1,8 @@
 
-![PictoPy Logo](https://aossie.org/_next/static/media/Pictopy.bdb654f4.png)
+
+<p align="center">
+  <img src="../blob/master/static/asset/favicon.ico" alt="PictoPy Logo" width="400" height="400">
+</p>
 
 ## PictoPy
 
