@@ -100,6 +100,4 @@ PictoPy's architecture consists of several modular components, each responsible 
 
 If you encounter any issues or have questions, please open an issue on the [GitHub Issues page](../issues).
 
-By following this detailed guide, you can set up the development environment for PictoPy, contribute to the project, and customize it to suit your needs. For more detailed information on specific features and functionalities, refer to the other pages in this wiki.
-
 ---
