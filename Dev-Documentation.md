@@ -39,7 +39,7 @@ The Browser Interface allows you to run PictoPy as a web application accessible 
    This command will build the Docker image and start the container as specified in `compose.yaml`.
 
 2. **Access the application:**
-   Open your browser and go to `http://127.0.0.1:5000`.
+   Open your browser and go to http://127.0.0.1:5000.
 
 **Option 2: Using Python Virtual Environment**
 
@@ -60,7 +60,7 @@ The Browser Interface allows you to run PictoPy as a web application accessible 
    ```
 
 3. **Access the application:**
-   Open your browser and go to `http://127.0.0.1:5000`.
+   Open your browser and go to http://127.0.0.1:5000.
 
 #### Native Interface
 
