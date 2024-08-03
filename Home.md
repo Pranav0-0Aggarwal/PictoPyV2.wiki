@@ -4,7 +4,7 @@
 
 ### Released Candidates:
 - **Location:**
-  - Navigate to the **Releases** section of the [repository](https://github.com/imxade/pictopyGSOC/releases).
+  - Navigate to the **Releases** section of the [repository](../../releases).
 - **Details:**
   - This section contains stable versions of the application.
   - Download the desired release by clicking on the relevant version.
@@ -29,7 +29,7 @@
 
 ### Note for Windows Users:
 - **False Positive Detection:**
-  - Windows Defender may falsely detect the executable as a Trojan. This is a known issue, as detailed [here](https://github.com/imxade/pictopyGSOC/issues/39).
+  - Windows Defender may falsely detect the executable as a Trojan. This is a known issue, as detailed [here](../../issues/39).
   - To proceed, you need to allow this threat in Windows Defender.
   - Once allowed, you can execute the application.
 
@@ -55,4 +55,4 @@
 
 ---
 
-Following these steps will help you get started with the application, enable AI tagging, and reset the app if necessary. For any issue or query, visit [Issues]() or [Discussions]()
+Following these steps will help you get started with the application, enable AI tagging, and reset the app if necessary. For any issue or query, visit [Issues](../../issues) or [Discussions](../../discussions)
