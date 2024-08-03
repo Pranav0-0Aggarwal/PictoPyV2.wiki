@@ -1,4 +1,3 @@
-### System Design for Backend
 
 The backend is responsible for handling data operations, processing requests, and interacting with the database. This includes retrieving media, managing selections, processing hide/delete operations, and serving the media content.
 
