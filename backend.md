@@ -8,7 +8,7 @@ The backend is responsible for handling data operations, processing requests, an
 - **API Endpoints**: Handles requests for media retrieval, actions (hide, delete), and navigation.
 - **Database**: Stores media metadata, file paths, and state (e.g., hidden, deleted).
 - **Media Processing**: Handles media operations, such as fetching, classifying, and updating records.
-- **Error Logging**: Captures and logs errors for debugging and monitoring [TODO].
+- **Error Logging**: Captures and logs errors for debugging and monitoring. [ToDo](https://github.com/imxade/pictopyGSOC/issues/39)
 
 ### Visual Flow of BackEnd
 
@@ -79,7 +79,7 @@ erDiagram
 - **Classify Media:** Classifies media based on predefined criteria or user input.
 - **Update Records:** Updates the database with new classification information or action results.
 
-**4. Error Logging:**[TODO]
+**4. Error Logging:**[ToDo](https://github.com/imxade/pictopyGSOC/issues/39)
 - **Captures Errors:** Logs errors encountered during API operations or media processing.
 - **Stores Logs:** Saves error information to a log file for monitoring and debugging.
 
@@ -98,10 +98,6 @@ erDiagram
 3. **Selection Management:**
    - **Select Media:** Updates selection state based on user actions.
    - **Bulk Actions:** Applies actions to selected media (e.g., hide or delete).
-
-4. **Error Handling:** [TODO]
-   - **Capture Errors:** Logs errors that occur during backend operations.
-   - **Monitor Logs:** Reviews log files for error tracking and debugging.
 
 ### Detailed Flow for Media Retrieval and Actions
 
