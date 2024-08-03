@@ -1,7 +1,7 @@
 <div style="
     border: 4px solid white;
     padding: 4px;
-    width: 300px;
+    width: 200px;
     align: center;
     border-radius: 10px; 
     justify-content: center;
