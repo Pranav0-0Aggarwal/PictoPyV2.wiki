@@ -2,13 +2,9 @@
     border: 4px solid white;
     padding: 4px;
     width: 300px;
-    text-align: center;
-    cursor: pointer;
+    align: center;
     border-radius: 10px; 
-    display: flex;
     justify-content: center;
-    align-items: center;
-    margin: 0 auto;
 ">
   <img src="../raw/master/static/asset/favicon.ico" alt="PictoPy Logo">
 </div>
