@@ -79,7 +79,8 @@ erDiagram
 - **Classify Media:** Classifies media based on predefined criteria or user input.
 - **Update Records:** Updates the database with new classification information or action results.
 
-**4. Error Logging:**[ToDo](https://github.com/imxade/pictopyGSOC/issues/39)
+**4. Error Logging:**
+- [ToDo](https://github.com/imxade/pictopyGSOC/issues/39)
 - **Captures Errors:** Logs errors encountered during API operations or media processing.
 - **Stores Logs:** Saves error information to a log file for monitoring and debugging.
 
