@@ -70,9 +70,8 @@ PictoPy is an advanced multimedia management application designed to streamline 
 
 > This shouldn't be needed under any circumstance, but the option remain.
 
-- **How to Reset:**
-  - Simply delete the `.pictopy` directory from your home directory.
-  - This will reset the app to its initial state.
+- Simply delete the `.pictopy` directory from your home directory.
+- This will reset the app to its initial state.
 
 ---
 
