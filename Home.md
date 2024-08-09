@@ -29,7 +29,7 @@ PictoPy is an advanced multimedia management application designed to streamline 
 - **Location:**
   - Navigate to the [**Releases**](../releases) section of the repository.
 - **Details:**
-  - This section will contain stable versions of the application.
+  - This section **will** contain stable versions of the application.
   - Download the desired release by clicking on the relevant version.
 
 ### Bleeding Edge Candidates:
