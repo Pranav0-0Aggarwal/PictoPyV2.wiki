@@ -1,7 +1,9 @@
 <div align="center">
   <img src="../raw/master/static/asset/favicon.ico" alt="PictoPy Logo" width="100px">
 
-  <img src="https://aossie.org/logo1.png" alt="PictoPy Logo" width="100px">
+  <a href="https://https://aossie.org/">
+    <img src="https://aossie.org/logo1.png" alt="PictoPy Logo" width="100px">
+  </a>
 </div>
 
 
