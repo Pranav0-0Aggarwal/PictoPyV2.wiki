@@ -51,13 +51,17 @@ PictoPy is an advanced multimedia management application designed to streamline 
 
 ## Executing the Application
 
+> Note:
+>
+>  - For Windows: **False Positive Detection**
+>    - Windows Defender may falsely detect the executable as a Trojan. This is a known issue, as mentioned [here](../issues/39).
+>    - To proceed, you need to allow this threat in Windows Defender.
+>    - Once allowed, you can execute the application.
+>
+>  - For Linux: GLIBC 2.35 or higher is needed for now
+
 ### General Instructions:
 - Once you have the executable files, simply run them to start the application.
-
-> Note for Windows: **False Positive Detection**
->  - Windows Defender may falsely detect the executable as a Trojan. This is a known issue, as mentioned [here](../issues/39).
->  - To proceed, you need to allow this threat in Windows Defender.
->  - Once allowed, you can execute the application.
 
 ### Successful Execution:
 - Upon successful execution, you should see the gallery interface with a navigation bar.
