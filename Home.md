@@ -52,7 +52,7 @@ PictoPy is an advanced multimedia management application designed to streamline 
 ## Executing the Application
 
 > Note:
->  - Currently, we only support x86 architecture.
+>  - Currently, can't assure full support for OSX and architecture other than x86.
 >
 >  - For Windows: **False Positive Detection**
 >    - Windows Defender may falsely detect the executable as a Trojan. This is a known issue, as mentioned [here](../issues/39).
