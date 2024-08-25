@@ -22,7 +22,7 @@ PictoPy is an advanced multimedia management application designed to streamline 
 
 ### Core Functionalities
 
-- **Grouping and Classification:** Media can be organized into groups based on directories or user-defined classes, allowing for flexible categorization.
+- **Grouping and Classification:** Media can be organized into groups based on directories or identified classes, allowing for flexible categorization.
 - **Dynamic UI:** The frontend is designed to provide a fluid user experience, with real-time updates and interactive elements.
 - **Enhanced Media Operations:** Perform advanced media operations, such as hiding, deleting, and restoring files, directly from the web interface.
 
