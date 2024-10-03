@@ -15,6 +15,7 @@ PictoPy is an advanced multimedia management application designed to streamline 
 
 ### Key Features
 
+- **Offline Functionality:** Once downloaded, nothing gets in or out of the local machine, including image processing models.
 - **Media Viewing:** Effortlessly display images and videos, organized by directory or class.
 - **Media Management:** Easily hide, delete, and restore media files with intuitive controls.
 - **Organizational Tools:** Group media into categories and manage their visibility with AI models.
