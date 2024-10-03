@@ -34,7 +34,7 @@ PictoPy is an advanced multimedia management application designed to streamline 
 | **OS**   | **Requirements**                   |
 |-------------|---------------------------------|
 | Linux       | packages: GLIBC(>=2.31), libxcb       |
-| Windows     | |
+| Windows     | -- |
 | OSX         | *Yet to be declared* |
 
 ----
