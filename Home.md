@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="../raw/master/static/asset/favicon.ico" alt="PictoPy Logo" width="100px">
 
@@ -30,10 +29,6 @@ PictoPy is an advanced multimedia management application designed to streamline 
 
 ----
 
-https://github.com/user-attachments/assets/ad343798-92c5-49be-bf1e-98ff4c7862cf
-
-----
-
 ## Requirements
 
 | **OS**   | **Requirements**                   |
@@ -46,13 +41,6 @@ https://github.com/user-attachments/assets/ad343798-92c5-49be-bf1e-98ff4c7862cf
 
 ## Where to Get the Executables?
 
-### Released Candidates:
-- **Location:**
-  - Navigate to the [**Releases**](../releases) section of the repository.
-- **Details:**
-  - This section **will** contain stable versions of the application.
-  - Download the desired release by clicking on the relevant version.
-
 ### Bleeding Edge Candidates:
 - **Location:**
   - Navigate to the [**Actions**](../actions) section of the repository.
@@ -63,9 +51,18 @@ https://github.com/user-attachments/assets/ad343798-92c5-49be-bf1e-98ff4c7862cf
   - Click on the download icon to download a zip file.
   - Extract the zip file to access the executable files.
 
+### Released Candidates: [Releases are yet to be made]
+- **Location:**
+  - Navigate to the [**Releases**](../releases) section of the repository.
+- **Details:**
+  - This section **will** contain stable versions of the application.
+  - Download the desired release by clicking on the relevant version.
+
 ---
 
 ## Executing the Application
+
+https://github.com/user-attachments/assets/ad343798-92c5-49be-bf1e-98ff4c7862cf
 
 > Note:
 >  - Due to the unavailability of physical machines, we can't assure support for OSX or architectures other than x86.
