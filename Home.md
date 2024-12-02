@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="../raw/master/static/asset/favicon.ico" alt="PictoPy Logo" width="100px">
 
@@ -29,6 +30,10 @@ PictoPy is an advanced multimedia management application designed to streamline 
 
 ----
 
+https://github.com/user-attachments/assets/ad343798-92c5-49be-bf1e-98ff4c7862cf
+
+----
+
 ## Requirements
 
 | **OS**   | **Requirements**                   |
@@ -42,6 +47,8 @@ PictoPy is an advanced multimedia management application designed to streamline 
 ## Where to Get the Executables?
 
 ### Bleeding Edge Candidates:
+
+![{9103CF8E-34DC-485C-8CEB-48E3750346D2}](https://github.com/user-attachments/assets/5ac3ecc2-8559-4281-bb49-6b3358b251c2)
 - **Location:**
   - Navigate to the [**Actions**](../actions) section of the repository.
 - **Details:**
@@ -61,8 +68,6 @@ PictoPy is an advanced multimedia management application designed to streamline 
 ---
 
 ## Executing the Application
-
-https://github.com/user-attachments/assets/ad343798-92c5-49be-bf1e-98ff4c7862cf
 
 > Note:
 >  - Due to the unavailability of physical machines, we can't assure support for OSX or architectures other than x86.
