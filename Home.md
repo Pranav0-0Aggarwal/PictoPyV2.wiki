@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/ad343798-92c5-49be-bf1e-98ff4c7862cf
 |-------------|---------------------------------|
 | Linux       | packages: GLIBC(>=2.31), libxcb       |
 | Windows     | -- |
-| OSX         | *Yet to be declared* |
+| OSX         | *Yet to be tested* |
 
 ----
 
